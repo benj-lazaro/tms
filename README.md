@@ -1,5 +1,7 @@
 # TMS
+
 Tenancy Made Simple
 
 ## What is it?
-A tenant management system web application
+
+A rudimentary tenant management web application
